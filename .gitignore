@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/
+results/
+_pod/
+paper/
+*.pt
+*.pth
+*.log
+*.pdf
+*.tar.gz
+*.aux
+*.toc
+*.out

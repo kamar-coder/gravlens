@@ -1,0 +1,12 @@
+# Put this in ~/.ssh/config on your Mac, then connect with:  ssh gravlens-pod
+# (current pod: Secure Cloud, id 8k44aibh9y1hbf-64410f17)
+
+Host gravlens-pod
+  HostName ssh.runpod.io           # Secure Cloud SSH proxy
+  User 8k44aibh9y1hbf-64410f17     # pod id - port suffix
+  Port 22
+  IdentityFile ~/.ssh/id_ed25519
+  RequestTTY yes                   # Secure Cloud requires a PTY; commands w/o it fail
+  ServerAliveInterval 60
+  ServerAliveCountMax 3
+  StrictHostKeyChecking accept-new
